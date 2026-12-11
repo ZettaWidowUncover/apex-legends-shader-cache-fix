@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://zettawidowuncover.github.io/apex-legends-shader-cache-fix/sitemap.xml
